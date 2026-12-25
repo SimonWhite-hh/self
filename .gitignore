@@ -1,0 +1,10 @@
+/out/
+/.tools/
+node_modules/
+*.apk
+*.jks
+*.keystore
+*.key
+*.pem
+.env
+.env.*
